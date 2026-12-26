@@ -2,7 +2,7 @@
 
 Hands-on governance, risk and compliance work, built on real applications I developed. I'm moving into cybersecurity GRC after 8 years as a senior business analyst in federal and commercial work, with a focus on risk assessment, RMF and AI governance.
 
-**Certifications:** CISA · CompTIA Security+ CE 
+**Certifications:** CISA (In Progress) · CompTIA Security+ CE 
 
 ## Projects
 
