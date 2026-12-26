@@ -30,7 +30,7 @@ ListingGenie is a free web app that turns a few property details into MLS-ready 
 
 ## About the app
 
-ListingGenie is a free web app, currently at propscribe.lovable.app, built with Lovable, that writes property listing descriptions for real estate agents. An agent enters the property address, year built, bedrooms, bathrooms and a few key features, picks which MLS system the listing is for, and picks a tone. The app fills in prewritten templates with those details, adjusting wording for the tone and length for the chosen MLS. It does not use an AI model, although the site describes itself as AI-powered. One founder builds and runs the app.
+ListingGenie is a free web app, currently at propscribe.lovable.app, built with Lovable, that writes property listing descriptions for real estate agents. An agent enters the property address, year built, bedrooms, bathrooms and a few key features, picks which MLS system the listing is for, and picks a tone. The app fills in prewritten templates with those details, adjusting wording for the tone and length for the chosen MLS. It does not use an AI model. The site previously described itself as AI-powered; that wording was removed on December 25, 2026 (see R-04). One founder builds and runs the app.
 
 **Data it handles:** property addresses and details typed in by agents. No sign-in is required, no AI provider receives the text, and as far as the founder can see, nothing is saved once the page closes. It never handles payment card numbers.
 
